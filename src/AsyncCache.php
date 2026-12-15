@@ -14,7 +14,6 @@ use Spiral\RoadRunner\KeyValue\Serializer\DefaultSerializer;
 use Spiral\RoadRunner\KeyValue\Serializer\SerializerInterface;
 
 /**
- * @psalm-suppress PropertyNotSetInConstructor
  * @property AsyncRPCInterface $rpc
  */
 class AsyncCache extends Cache implements AsyncStorageInterface
