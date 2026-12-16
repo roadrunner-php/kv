@@ -14,6 +14,7 @@
 
 [![Psalm Level](https://shepherd.dev/github/roadrunner-php/kv/level.svg)](https://shepherd.dev/github/roadrunner-php/kv)
 [![Type Coverage](https://shepherd.dev/github/roadrunner-php/kv/coverage.svg)](https://shepherd.dev/github/roadrunner-php/kv)
+[![Codecov](https://codecov.io/gh/roadrunner-php/kv/branch/4.x/graph/badge.svg)](https://app.codecov.io/gh/roadrunner-php/kv/tree/4.x)
 [![Mutation testing badge](https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2Froadrunner-php%2Fkv%2F4.x)](https://dashboard.stryker-mutator.io/reports/github.com/roadrunner-php/kv/4.x)
 
 </div>
@@ -87,7 +88,7 @@ $cache = $factory->select('test');
 
 $cache->set('key', 'value');
 
-echo $cache->get('key'); // string(5) "value"
+echo $cache->get('key'); // value
 ```
 
 ## Serialization
